@@ -9,7 +9,7 @@ Atuo com governança de processos, construindo ferramentas de dados e automaçã
 
 ## Projetos em destaque
 
-- **[LockPin](https://github.com/sdtx-git/LockPin)**: gerenciador de senhas local-first e zero-knowledge em Tauri v2, Rust e React. AES-256-GCM, Argon2id, TOTP, cofre de coação e kill switch, desbloqueio por Windows Hello e modo portátil num pendrive para Windows e Linux.
+- **[LockPin](https://github.com/sdtx-git/LockPin)**: gerenciador de senhas local-first e zero-knowledge em Tauri v2, Rust e React. AES-256-GCM, Argon2id, TOTP, cofre de coação e kill switch, desbloqueio por Windows Hello, sincronização cifrada na rede local sem nuvem e modo portátil num pendrive para Windows e Linux. Versão [3.0.0](https://github.com/sdtx-git/LockPin/releases/tag/v3.0.0) disponível para download.
 - **[Ecossistema de Governança de Pessoas](https://github.com/sdtx-git/ecossistema-portfolio)**: auditoria de hierarquia, SLA de reposições e compliance de jornada, com o Exo, assistente de gestão com login, escopo por nível hierárquico e trilha de auditoria, e cargas automáticas com validação por hash, retentativa e circuit breaker. FastAPI + JavaScript sem build, dados 100% sintéticos.
 
 ## Stack
